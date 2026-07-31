@@ -1,0 +1,841 @@
+{
+  "generatedAt": "2026-07-30T07:04:03.799Z",
+  "period": {
+    "label": "Março a setembro",
+    "startMonth": 3,
+    "endMonth": 9,
+    "dryDayThresholdMm": 1
+  },
+  "methodology": {
+    "enso": "Predominância definida pela média do ONI nas estações móveis FMA a ASO: El Niño ≥ 0,5 °C; La Niña ≤ -0,5 °C; caso contrário, Neutro.",
+    "rainfall": "A série comparável de 1996 a 2025 usa exclusivamente ECMWF ERA5 em grade de 0,25°. Em 2026, o ERA5 cobre as datas já publicadas e o NOAA GFS completa apenas a cauda recente, marcada como provisória. O GFS não é usado como série desde 1996 porque seu arquivo homogêneo não cobre esse período."
+  },
+  "sources": [
+    {
+      "name": "NOAA Climate Prediction Center — Oceanic Niño Index",
+      "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
+    },
+    {
+      "name": "Open-Meteo Historical Weather API — ERA5",
+      "url": "https://open-meteo.com/en/docs/historical-weather-api"
+    },
+    {
+      "name": "Open-Meteo GFS API — NOAA GFS",
+      "url": "https://open-meteo.com/en/docs/gfs-api"
+    },
+    {
+      "name": "Copernicus Climate Data Store — ERA5",
+      "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels"
+    },
+    {
+      "name": "IBGE — Malhas territoriais",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/14"
+    },
+    {
+      "name": "IBGE — Localidades do Brasil 2022",
+      "url": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/27385-localidades.html"
+    }
+  ],
+  "availableYears": [
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "years": [
+    {
+      "year": 1996,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": -0.36,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.59,
+        "MAM": -0.39,
+        "AMJ": -0.31,
+        "MJJ": -0.3,
+        "JJA": -0.27,
+        "JAS": -0.32,
+        "ASO": -0.35
+      }
+    },
+    {
+      "year": 1997,
+      "phase": "el_nino",
+      "phaseLabel": "El Niño",
+      "meanOni": 1.11,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.1,
+        "MAM": 0.28,
+        "AMJ": 0.75,
+        "MJJ": 1.22,
+        "JJA": 1.6,
+        "JAS": 1.9,
+        "ASO": 2.14
+      }
+    },
+    {
+      "year": 1998,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": -0.07,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": 1.44,
+        "MAM": 0.99,
+        "AMJ": 0.45,
+        "MJJ": -0.13,
+        "JJA": -0.78,
+        "JAS": -1.12,
+        "ASO": -1.31
+      }
+    },
+    {
+      "year": 1999,
+      "phase": "la_nina",
+      "phaseLabel": "La Niña",
+      "meanOni": -1.07,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -1.07,
+        "MAM": -0.98,
+        "AMJ": -1.02,
+        "MJJ": -1.04,
+        "JJA": -1.1,
+        "JAS": -1.11,
+        "ASO": -1.16
+      }
+    },
+    {
+      "year": 2000,
+      "phase": "la_nina",
+      "phaseLabel": "La Niña",
+      "meanOni": -0.69,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -1.07,
+        "MAM": -0.81,
+        "AMJ": -0.71,
+        "MJJ": -0.64,
+        "JJA": -0.55,
+        "JAS": -0.51,
+        "ASO": -0.55
+      }
+    },
+    {
+      "year": 2001,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": -0.22,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.44,
+        "MAM": -0.34,
+        "AMJ": -0.25,
+        "MJJ": -0.12,
+        "JJA": -0.08,
+        "JAS": -0.13,
+        "ASO": -0.19
+      }
+    },
+    {
+      "year": 2002,
+      "phase": "el_nino",
+      "phaseLabel": "El Niño",
+      "meanOni": 0.58,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": 0.09,
+        "MAM": 0.2,
+        "AMJ": 0.43,
+        "MJJ": 0.65,
+        "JJA": 0.79,
+        "JAS": 0.86,
+        "ASO": 1.01
+      }
+    },
+    {
+      "year": 2003,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": 0.07,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": 0.38,
+        "MAM": -0.04,
+        "AMJ": -0.26,
+        "MJJ": -0.16,
+        "JJA": 0.08,
+        "JAS": 0.21,
+        "ASO": 0.26
+      }
+    },
+    {
+      "year": 2004,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": 0.38,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": 0.23,
+        "MAM": 0.17,
+        "AMJ": 0.17,
+        "MJJ": 0.28,
+        "JJA": 0.47,
+        "JAS": 0.64,
+        "ASO": 0.7
+      }
+    },
+    {
+      "year": 2005,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": 0.14,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": 0.45,
+        "MAM": 0.43,
+        "AMJ": 0.29,
+        "MJJ": 0.11,
+        "JJA": -0.06,
+        "JAS": -0.14,
+        "ASO": -0.11
+      }
+    },
+    {
+      "year": 2006,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": -0.02,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.57,
+        "MAM": -0.37,
+        "AMJ": -0.14,
+        "MJJ": -0.03,
+        "JJA": 0.1,
+        "JAS": 0.3,
+        "ASO": 0.54
+      }
+    },
+    {
+      "year": 2007,
+      "phase": "la_nina",
+      "phaseLabel": "La Niña",
+      "meanOni": -0.53,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.12,
+        "MAM": -0.32,
+        "AMJ": -0.38,
+        "MJJ": -0.47,
+        "JJA": -0.56,
+        "JAS": -0.81,
+        "ASO": -1.07
+      }
+    },
+    {
+      "year": 2008,
+      "phase": "la_nina",
+      "phaseLabel": "La Niña",
+      "meanOni": -0.66,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -1.29,
+        "MAM": -1.01,
+        "AMJ": -0.84,
+        "MJJ": -0.61,
+        "JJA": -0.37,
+        "JAS": -0.23,
+        "ASO": -0.24
+      }
+    },
+    {
+      "year": 2009,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": 0.16,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.61,
+        "MAM": -0.33,
+        "AMJ": 0.01,
+        "MJJ": 0.28,
+        "JJA": 0.45,
+        "JAS": 0.58,
+        "ASO": 0.71
+      }
+    },
+    {
+      "year": 2010,
+      "phase": "la_nina",
+      "phaseLabel": "La Niña",
+      "meanOni": -0.51,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": 0.84,
+        "MAM": 0.35,
+        "AMJ": -0.17,
+        "MJJ": -0.66,
+        "JJA": -1.05,
+        "JAS": -1.35,
+        "ASO": -1.56
+      }
+    },
+    {
+      "year": 2011,
+      "phase": "la_nina",
+      "phaseLabel": "La Niña",
+      "meanOni": -0.58,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.8,
+        "MAM": -0.62,
+        "AMJ": -0.46,
+        "MJJ": -0.37,
+        "JJA": -0.43,
+        "JAS": -0.58,
+        "ASO": -0.79
+      }
+    },
+    {
+      "year": 2012,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": 0.03,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.46,
+        "MAM": -0.36,
+        "AMJ": -0.17,
+        "MJJ": 0.06,
+        "JJA": 0.3,
+        "JAS": 0.41,
+        "ASO": 0.41
+      }
+    },
+    {
+      "year": 2013,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": -0.26,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.21,
+        "MAM": -0.19,
+        "AMJ": -0.27,
+        "MJJ": -0.34,
+        "JJA": -0.35,
+        "JAS": -0.28,
+        "ASO": -0.21
+      }
+    },
+    {
+      "year": 2014,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": 0.15,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.14,
+        "MAM": 0.15,
+        "AMJ": 0.31,
+        "MJJ": 0.23,
+        "JJA": 0.1,
+        "JAS": 0.11,
+        "ASO": 0.28
+      }
+    },
+    {
+      "year": 2015,
+      "phase": "el_nino",
+      "phaseLabel": "El Niño",
+      "meanOni": 1.35,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": 0.65,
+        "MAM": 0.81,
+        "AMJ": 1.02,
+        "MJJ": 1.25,
+        "JJA": 1.57,
+        "JAS": 1.91,
+        "ASO": 2.21
+      }
+    },
+    {
+      "year": 2016,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": 0.27,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": 1.71,
+        "MAM": 1.05,
+        "AMJ": 0.49,
+        "MJJ": 0,
+        "JJA": -0.31,
+        "JAS": -0.5,
+        "ASO": -0.58
+      }
+    },
+    {
+      "year": 2017,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": 0.15,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": 0.18,
+        "MAM": 0.31,
+        "AMJ": 0.4,
+        "MJJ": 0.39,
+        "JJA": 0.19,
+        "JAS": -0.07,
+        "ASO": -0.34
+      }
+    },
+    {
+      "year": 2018,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": -0.01,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.57,
+        "MAM": -0.39,
+        "AMJ": -0.13,
+        "MJJ": 0.06,
+        "JJA": 0.14,
+        "JAS": 0.27,
+        "ASO": 0.53
+      }
+    },
+    {
+      "year": 2019,
+      "phase": "el_nino",
+      "phaseLabel": "El Niño",
+      "meanOni": 0.5,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": 0.84,
+        "MAM": 0.77,
+        "AMJ": 0.64,
+        "MJJ": 0.52,
+        "JJA": 0.33,
+        "JAS": 0.19,
+        "ASO": 0.23
+      }
+    },
+    {
+      "year": 2020,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": -0.16,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": 0.53,
+        "MAM": 0.3,
+        "AMJ": 0.01,
+        "MJJ": -0.23,
+        "JJA": -0.36,
+        "JAS": -0.53,
+        "ASO": -0.85
+      }
+    },
+    {
+      "year": 2021,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": -0.48,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.71,
+        "MAM": -0.55,
+        "AMJ": -0.39,
+        "MJJ": -0.3,
+        "JJA": -0.35,
+        "JAS": -0.45,
+        "ASO": -0.63
+      }
+    },
+    {
+      "year": 2022,
+      "phase": "la_nina",
+      "phaseLabel": "La Niña",
+      "meanOni": -0.87,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.86,
+        "MAM": -0.95,
+        "AMJ": -0.9,
+        "MJJ": -0.78,
+        "JJA": -0.76,
+        "JAS": -0.87,
+        "ASO": -0.97
+      }
+    },
+    {
+      "year": 2023,
+      "phase": "el_nino",
+      "phaseLabel": "El Niño",
+      "meanOni": 0.82,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.02,
+        "MAM": 0.27,
+        "AMJ": 0.57,
+        "MJJ": 0.84,
+        "JJA": 1.12,
+        "JAS": 1.37,
+        "ASO": 1.6
+      }
+    },
+    {
+      "year": 2024,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": 0.38,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": 1.26,
+        "MAM": 0.82,
+        "AMJ": 0.49,
+        "MJJ": 0.22,
+        "JJA": 0.08,
+        "JAS": -0.07,
+        "ASO": -0.17
+      }
+    },
+    {
+      "year": 2025,
+      "phase": "neutral",
+      "phaseLabel": "Neutro",
+      "meanOni": -0.13,
+      "isProvisional": false,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ",
+        "MJJ",
+        "JJA",
+        "JAS",
+        "ASO"
+      ],
+      "seasons": {
+        "FMA": -0.06,
+        "MAM": 0.02,
+        "AMJ": -0.02,
+        "MJJ": -0.04,
+        "JJA": -0.14,
+        "JAS": -0.28,
+        "ASO": -0.4
+      }
+    },
+    {
+      "year": 2026,
+      "phase": "el_nino",
+      "phaseLabel": "El Niño",
+      "meanOni": 0.54,
+      "isProvisional": true,
+      "observedSeasons": [
+        "FMA",
+        "MAM",
+        "AMJ"
+      ],
+      "seasons": {
+        "FMA": 0.13,
+        "MAM": 0.51,
+        "AMJ": 0.98
+      }
+    }
+  ]
+}
